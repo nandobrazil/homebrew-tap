@@ -1,6 +1,6 @@
 cask "toolbelt" do
-  version "0.2.5"
-  sha256 "d50a0bd266dbb8e982e9c9661b4ab0b2bd53b6fd036d48b8ac326c3bf2c38806"
+  version "0.3.0"
+  sha256 "0f5f8b0e8527692fe1807958fe76c3ca6f40583613378714a8c00ff1abd98bf8"
 
   url "https://github.com/nandobrazil/toolbelt/releases/download/v#{version}/Toolbelt-#{version}.dmg"
   name "Toolbelt"
@@ -15,7 +15,7 @@ cask "toolbelt" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Toolbelt.app"
 
